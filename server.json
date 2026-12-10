@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pro.genvibe/genvibe",
+  "title": "GenVibe",
+  "description": "Turns an app idea from a chat into a short link that opens it in the GenVibe app builder.",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.genvibe.pro/connecting-other-services/assistants",
+  "repository": {
+    "url": "https://github.com/genvibe-ai/genvibe-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://genvibe.pro/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://genvibe.pro/mcp"
+    }
+  ]
+}

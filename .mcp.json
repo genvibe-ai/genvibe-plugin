@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "genvibe": {
+      "type": "http",
+      "url": "https://genvibe.pro/mcp"
+    }
+  }
+}

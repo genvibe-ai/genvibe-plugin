@@ -1,0 +1,21 @@
+{
+  "name": "genvibe",
+  "displayName": "GenVibe",
+  "version": "1.0.0",
+  "description": "Turns an app idea from a chat into a short link that opens it in the GenVibe app builder.",
+  "author": {
+    "name": "GenVibe",
+    "url": "https://genvibe.pro"
+  },
+  "homepage": "https://docs.genvibe.pro/connecting-other-services/assistants",
+  "privacyPolicyUrl": "https://genvibe.pro/privacy",
+  "repository": "https://github.com/genvibe-ai/genvibe-plugin",
+  "license": "MIT",
+  "keywords": [
+    "app-builder",
+    "web-apps",
+    "mobile-apps",
+    "no-code",
+    "mcp"
+  ]
+}

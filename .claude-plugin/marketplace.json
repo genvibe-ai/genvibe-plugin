@@ -1,0 +1,20 @@
+{
+  "name": "genvibe",
+  "owner": {
+    "name": "GenVibe",
+    "url": "https://genvibe.pro"
+  },
+  "metadata": {
+    "description": "GenVibe's plugin for assistants: an app idea from a chat, opened in GenVibe with one link."
+  },
+  "plugins": [
+    {
+      "name": "genvibe",
+      "source": "./",
+      "description": "Turns an app idea from a chat into a short link that opens it in the GenVibe app builder.",
+      "version": "1.0.0",
+      "homepage": "https://docs.genvibe.pro/connecting-other-services/assistants",
+      "license": "MIT"
+    }
+  ]
+}
