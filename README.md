@@ -11,7 +11,6 @@ It holds no server code. It points at GenVibe's hosted connector and adds one sk
 | `.mcp.json` | The connector's address: `https://genvibe.pro/mcp` (Streamable HTTP, no sign-in) |
 | `skills/genvibe-app-idea/SKILL.md` | A skill that writes the idea as a short brief and asks the connector for a link |
 | `server.json` | The connector's record in the official MCP Registry (`pro.genvibe/genvibe`) |
-| `assets/icon.png` | The GenVibe mark on a solid plate |
 
 ## What it does
 
