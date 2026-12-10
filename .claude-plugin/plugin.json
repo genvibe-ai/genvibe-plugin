@@ -9,6 +9,9 @@
   },
   "homepage": "https://docs.genvibe.pro/connecting-other-services/assistants",
   "privacyPolicyUrl": "https://genvibe.pro/privacy",
+  "termsOfServiceUrl": "https://genvibe.pro/terms",
+  "supportUrl": "https://genvibe.pro/contact",
+  "documentationUrl": "https://docs.genvibe.pro/connecting-other-services/assistants",
   "repository": "https://github.com/genvibe-ai/genvibe-plugin",
   "license": "MIT",
   "keywords": [
